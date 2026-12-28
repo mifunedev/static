@@ -15,11 +15,11 @@ This is the second video. It comes after `videos/brain-hand-app/r3`.
   - Frame 338 (0:11.27, 8.132) and frame 340 (0:11.33, 8.037): a drawn move in scene 2, where the two task lines grow.
   - Frame 1344 (0:44.80, 135.263): the live page turns dark.
   - Frame 1381 (0:46.03, 133.962): the live page turns light.
-- Nobody has listened to the narration yet. Listen at 0:27 first: the local transcription heard "build and test" for "Builds and tests". The voice is synthetic.
+- The operator watched r2 on 2026-12-28 and said that the latest round is good. There are two audio problems: "Mifune" is said wrong. It is said "muh-FOON". The voice is also scratchy in some places. At 0:27 the local transcription heard "build and test" for "Builds and tests". The voice is synthetic.
 - The live page in scene 8 is a recording at 3x speed, captured frame by frame, with a drawn pointer and a drawn browser window. One public sentence about the source file was removed from the picture.
 - Private values are cut to "[...]" in the terminal text. On the GitHub pages a grey block covers the account name.
 - Waits are cut and marked with yellow chips. The pictures of the merged pages are from later that day.
-- The video says "Both are merged". It makes no claim about who merged.
+- The video says "Both are merged". It makes no claim about who merged. "Nothing goes live until you approve" describes a rule in the message to the agents, not a technical lock.
 - The scenes come from the same real run as `r1`, on 2026-12-28. Scene 1 and the end card are graphics.
 - Captions are burned in, and `r2/captions.srt` has them too. They equal the script.
 - The check for private values passes on all 1611 frames, and it catches a computer name that was planted as a test.

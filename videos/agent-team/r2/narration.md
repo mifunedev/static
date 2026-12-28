@@ -1,6 +1,6 @@
 # Narration for agent-team r2
 
-Status: recorded, for review. Nobody has listened to the narration yet. Listen at 0:27 first: the local transcription heard "build and test" for "Builds and tests".
+Status: recorded, for review. The operator watched r2 on 2026-12-28 and said that the latest round is good. There are two audio problems: "Mifune" is said wrong. It is said "muh-FOON". The voice is also scratchy in some places. At 0:27 the local transcription heard "build and test" for "Builds and tests".
 
 Voice: synthetic, en-US-AndrewMultilingualNeural, rate +14%.
 

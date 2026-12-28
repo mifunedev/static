@@ -21,7 +21,7 @@ The video shows one real run, made on 2026-12-28. One message gives a lead agent
   - Frame 338 (0:11.27, 8.132) and frame 340 (0:11.33, 8.037): a drawn move in scene 2, where the two task lines grow.
   - Frame 1344 (0:44.80, 135.263): the live page turns dark.
   - Frame 1381 (0:46.03, 133.962): the live page turns light.
-- Nobody has listened to the narration yet. Listen at 0:27 first: the local transcription heard "build and test" for "Builds and tests". The voice is synthetic.
+- The operator watched r2 on 2026-12-28 and said that the latest round is good. There are two audio problems: "Mifune" is said wrong. It is said "muh-FOON". The voice is also scratchy in some places. At 0:27 the local transcription heard "build and test" for "Builds and tests". The voice is synthetic.
 
 ## What was edited
 
