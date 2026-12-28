@@ -1,7 +1,8 @@
 # Narration for brain-hand-app r4
 
-Voice: en-US-AndrewMultilingualNeural, rate +14%, pitch +0Hz.
-The pauses between lines are shorter than in r3.
+Voice: en-US-AndrewMultilingualNeural, rate +14%. The pitch is +14 Hz for all lines except line 5, which has +16 Hz.
+The measured pauses after lines 1 to 6 are 0.68, 1.67, 0.79, 1.25, 1.45 and 1.40 s.
+Lines 2, 4, 5 and 6 were spoken with other punctuation than the text below. The words are the same.
 
 | Line | Starts at | Speech length | Text |
 |---|---|---|---|
