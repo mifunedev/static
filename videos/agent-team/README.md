@@ -16,4 +16,4 @@ Each revision has its own folder. Add a new folder for a new revision. Do not ov
 - The steps of task 2 are not shown, only its tab and its finished pull request.
 - The target card and the score cards are drawn from the advisor's real files. The pull request pictures were taken signed out, before each merge. Both were ready for review. The agents did not merge them.
 - The voice is synthetic. Captions are burned in.
-- Only the 16:9 version exists.
+- The 9:16 version (1080x1920) has its own phone layout. The sound, the captions and the facts are the same. Terminal text is wrapped to about 40 characters a line, and some lines and side panels are left out.
