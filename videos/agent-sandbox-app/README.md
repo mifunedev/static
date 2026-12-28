@@ -18,4 +18,4 @@ Use `r5`. Do not share or publish `r3` and `r4`: they promote Always On, but swi
 - The tests and drift checks passed. One check, `check:pricing-package`, failed with 401, because the Hand has no valid sign-in for the package registry. The build was not run. The video says this.
 - The two Console pictures are illustrations with the create form's real labels. They are not screenshots, and the video says so.
 - The voice is synthetic. Captions are burned in.
-- Only the 16:9 version exists.
+- The 9:16 version (1080x1920) has its own phone layout. The sound, the captions and the facts are the same. Terminal text is wrapped to about 40 characters a line, and some lines and side panels are left out.
