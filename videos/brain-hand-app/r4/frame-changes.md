@@ -1,6 +1,6 @@
 # Frame changes in brain-hand-app r4
 
-check-render.py does not pass: 29 frame changes over its limit of 8.0, highest 43.18; r3 has 24, highest 43.7. The operator decides whether to accept it.
+check-render.py does not pass: 29 frame changes over its limit of 8.0, highest 43.18; r3 has 24, highest 43.7. The operator accepted this exception on 2026-12-28.
 
 - The value is the mean grey difference between a frame and the frame before it, at 160x90 pixels, from 0 to 255.
 - Frame 0 is the first frame. The video has 1569 frames at 30 frames per second.

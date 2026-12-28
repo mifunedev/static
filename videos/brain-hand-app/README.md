@@ -28,7 +28,7 @@ Use `r3`. It is the lead video. It says that Always On is available, so publish 
 - Labels and icons in the real Console footage were edited to match Console 1.32.0.
 - Publish r4 only after Console 1.32.0 and Always On are live in production.
 - Nobody has listened to the narration yet. Listen to lines 2, 5 and 6 first. `r4/narration.md` has the text and the start times.
-- check-render.py does not pass: 29 frame changes over its limit of 8.0, highest 43.18; r3 has 24, highest 43.7. `r4/frame-changes.md` lists each one with its cause. The operator decides whether to accept it.
+- check-render.py does not pass: 29 frame changes over its limit of 8.0, highest 43.18; r3 has 24, highest 43.7. `r4/frame-changes.md` lists each one with its cause. The operator accepted this exception on 2026-12-28.
 - checklock does not pass and cannot detect a 1 px label shift; it skipped four boxes. It is our own check of label positions.
 - The video is 52.3 seconds long, 1920x1080, in 16:9 only. It has one 1280x720 thumbnail and one 1920x1080 cover. `r4/contact-sheet.png` shows frames from the whole video.
 - The voice is synthetic. Captions are burned in, and there is no caption file.
