@@ -2,13 +2,17 @@
 
 Each revision has its own folder. Add a new folder for a new revision. Do not overwrite an earlier one.
 
-Use `r5`. Do not share or publish `r3` and `r4`: they promote Always On, but switching to Always On was disabled in the console when they were recorded. Their files stay here as history.
+This folder is not chosen. Use `videos/brain-hand-app/r3`.
+
+`r5` is not chosen. Its story became a failed package check, and its thumbnails lost detail compared with `r4`. The operator likes `r4` more than `r5`.
+
+`r3` and `r4` say that Always On is available, so the same condition applies: publish them only when Always On is live.
 
 | Revision | Length | What changed |
 |---|---|---|
-| `r5` (latest) | 55 s | New script: a Brain is the primary computer, a Hand is a task computer. One real recording of Claude Code running the website's tests on a Hand. No Always On claim |
-| `r4` (held back) | 49 s | Three raspy narration lines replaced |
-| `r3` (held back) | 49 s | "Agent node" and "sandbox node" wording, Herdr and Always On lines, new cover and thumbnail |
+| `r5` (not chosen) | 55 s | New script: a Brain is the primary computer, a Hand is a task computer. One real recording of Claude Code running the website's tests on a Hand. No Always On claim |
+| `r4` | 49 s | Three raspy narration lines replaced |
+| `r3` | 49 s | "Agent node" and "sandbox node" wording, Herdr and Always On lines, new cover and thumbnail |
 | `r2` | 45 s | Live usage dashboard as the demo app |
 | `r1` | 45 s | "Agent" and "sandbox" wording, first branded cover |
 

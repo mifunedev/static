@@ -2,6 +2,8 @@
 
 Each revision has its own folder. Add a new folder for a new revision. Do not overwrite an earlier one.
 
+This is the second video. It comes after `videos/brain-hand-app/r3`.
+
 | Revision | Length | What it shows |
 |---|---|---|
 | `r1` (latest) | 96 s | One message gives a supervisor two tasks. The video follows task 1 step by step and shows both pull requests, ready for review |
@@ -14,6 +16,7 @@ Each revision has its own folder. Add a new folder for a new revision. Do not ov
 - The operator approved both plans before the run. The video says this, and that agents wait for approval by default.
 - The code review of task 1 raised one question. No agent changed it: the operator decides. The video says this.
 - The steps of task 2 are not shown, only its tab and its finished pull request.
-- The target card and the score cards are drawn from the advisor's real files. The pull request pictures were taken signed out, before each merge. Both were ready for review. The agents did not merge them.
+- The target card and the score cards are drawn from the advisor's real files. The pull request pictures were taken signed out, before each merge. The agents left both pull requests ready for review.
+- The thumbnails use the detailed style of `videos/brain-hand-app/r3`. In thumbnail a, the three workers under each advisor are an illustration, not a count. Thumbnail b shortens the start message.
 - The voice is synthetic. Captions are burned in.
 - The 9:16 version (1080x1920) has its own phone layout. The sound, the captions and the facts are the same. Terminal text is wrapped to about 40 characters a line, and some lines and side panels are left out.
