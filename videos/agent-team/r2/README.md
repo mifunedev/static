@@ -1,6 +1,6 @@
 # Agent team demo, r2
 
-Status: the current version, for review. The earlier version, `../r1`, is unchanged.
+Status: an earlier version. `../r3` is the newest version, for review. It has the same pictures and new voice takes.
 
 The video shows one real run, made on 2026-12-28. One message gives a lead agent two website tasks. Two agents do them at the same time, and both changes go live on mifune.dev.
 

@@ -6,8 +6,21 @@ This is the second video. It comes after `videos/brain-hand-app/r3`.
 
 | Revision | Length | What it shows |
 |---|---|---|
-| `r2` (current version, for review) | 53.7 s | One message gives a lead agent two website tasks. Two agents work at the same time, both changes are merged, and both are live |
+| `r3` (newest, for review) | 53.7 s | The pictures of `r2` with new voice takes, because r2 says "Mifune" wrong and has some voice scratchiness |
+| `r2` (earlier version) | 53.7 s | One message gives a lead agent two website tasks. Two agents work at the same time, both changes are merged, and both are live |
 | `r1` (earlier version, unchanged) | 96 s | One message gives a supervisor two tasks. The video follows task 1 step by step and shows both pull requests, ready for review |
+
+## About r3
+
+- The pictures, the captions, the words, the cover and the thumbnail are the same as in `r2`. Only the voice changed.
+- Nobody has listened to the narration of r3 yet. Listen to "Mifune" at the start first. The operator chose the spoken spelling Muh-foon. Then listen for scratchy places. The voice is synthetic.
+- By our measurement, lines 3 and 4 of r3 are still rougher than brain-hand r4. The other lines are inside its range. Lines 5 (170 ms) and 7 (160 ms) are over our old limit of 150 ms for one rough stretch. We chose the takes with these same measures, so the better numbers do not prove that the scratchiness is gone.
+- Why agent-team r2 measures rougher than brain-hand r4: The roughness is already in the raw takes from the speech service; our processing did not add it. In r2 the loudness of the voice flutters more, 30 to 75 times per second, in its low range (200 to 1000 Hz): median 8.7 % against 6.6 % in r4. The voice pulses are also a little less regular. This fits the word "scratchy", but it does not prove that this is what the operator hears: there are 8 lines against 6, with different texts, and 56 measures were compared.
+- check-render.py does not pass: r3 has the same 4 frame changes over its limit of 8.0 as r2. The operator has not decided on this yet.
+  - Frame 338 (0:11.27, 8.132) and frame 340 (0:11.33, 8.037): a drawn move in scene 2, where the two task lines grow.
+  - Frame 1344 (0:44.80, 135.263): the live page turns dark.
+  - Frame 1381 (0:46.03, 133.962): the live page turns light.
+- The other points about the pictures and the words under "About r2" are also true for r3: the live page recording at 3x speed, the removed sentence, the private values, the cut waits, and what the video says about merges.
 
 ## About r2
 
