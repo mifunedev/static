@@ -15,7 +15,7 @@ This is the second video. It comes after `videos/brain-hand-app/r3`.
   - Frame 338 (0:11.27, 8.132) and frame 340 (0:11.33, 8.037): a drawn move in scene 2, where the two task lines grow.
   - Frame 1344 (0:44.80, 135.263): the live page turns dark.
   - Frame 1381 (0:46.03, 133.962): the live page turns light.
-- The operator watched r2 on 2026-12-28 and said that the latest round is good. There are two audio problems: "Mifune" is said wrong. It must be said as in `mifune-architecture-15s`. The voice is also scratchy in some places. At 0:27 the local transcription heard "build and test" for "Builds and tests". The voice is synthetic.
+- The operator watched r2 on 2026-12-28 and said that the latest round is good. There are two audio problems: "Mifune" is said wrong. The operator chose the spoken spelling Muh-foon. The voice is also scratchy in some places. At 0:27 the local transcription heard "build and test" for "Builds and tests". The voice is synthetic.
 - The live page in scene 8 is a recording at 3x speed, captured frame by frame, with a drawn pointer and a drawn browser window. One public sentence about the source file was removed from the picture.
 - Private values are cut to "[...]" in the terminal text. On the GitHub pages a grey block covers the account name.
 - Waits are cut and marked with yellow chips. The pictures of the merged pages are from later that day.
