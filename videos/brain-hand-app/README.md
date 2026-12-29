@@ -2,11 +2,12 @@
 
 Each revision has its own folder. Add a new folder for a new revision. Do not overwrite an earlier one.
 
-Use `r3`. It is the lead video. It says that Always On is available, so publish it when Always On is live. `r2` is an older version with the same Always On line. It stays here as history. `r5` is the newest version, for review. It does not replace `r3`. `r4` is the version before it, with the same pictures.
+Use `r3`. It is the lead video. It says that Always On is available, so publish it when Always On is live. `r2` is an older version with the same Always On line. It stays here as history. `r6` is the newest version, for review. It does not replace `r3`. `r5` is the version before it, with the same sound and another cover.
 
 | Revision | Length | What changed |
 |---|---|---|
-| `r5` (newest, for review) | 52 s | The pictures of `r4`. Line 1 has a new voice take, because r4 says "Mifune" wrong |
+| `r6` (newest, for review) | 52 s | A new cover and its fade. All else is that of `r5` |
+| `r5` (earlier version) | 52 s | The pictures of `r4`. Line 1 has a new voice take, because r4 says "Mifune" wrong |
 | `r4` (earlier version) | 52 s | Current Console labels and icons, "computer" wording, new narration, cover, thumbnail and end card |
 | `r3` (lead video) | 49 s | Three raspy narration lines replaced |
 | `r2` | 49 s | "Brain node" and "hand node" wording, live usage dashboard, Herdr and Always On lines, new cover and thumbnail |
@@ -23,6 +24,20 @@ Use `r3`. It is the lead video. It says that Always On is available, so publish 
 - The usage dashboard was filmed after the rest. Its title was edited to "Hand node usage". Its readings are real.
 - When the video was recorded, the Console said that switching existing nodes to Always On was disabled. That notice was removed from the pairing shot. The greyed-out "Switch to Always On" button is briefly visible.
 - The account name, node IDs and private IPs are blurred. Node names and the private app's address are visible.
+
+## About r6
+
+- The cover is new, with its fade into the first scene. The words, the sound, the captions and their times are those of `r5`.
+- The operator chose the cover. The operator has not watched this round yet.
+- The new cover shows the app of this video in a browser window, with "Brain resumed" and "Hand paired". The window is a drawing with an example address.
+- The fade ends at 4.33 s. From there to 8.33 s the content of the picture is the same as in r5, but it was encoded again. From 8.33 s to the end the picture is identical to r5.
+- During the 0.37 s fade after the cover, the faint caption "on-demand cloud computers." crosses the label "Hand paired". The fade itself is as in r5.
+- The sound is that of r5, so the points about the voice of r5 are also true for r6. Our checks did not include listening. The voice is synthetic.
+- Publish r6 only after Console 1.32.0 and Always On are live in production.
+- check-render.py does not pass: r6 has the same 29 frame changes over its limit of 8.0 as r5 and r4, highest 43.18 at frame 435. All of them are after 8.33 s, in the unchanged part. The new cover adds none. The operator accepted this exception for r4 on 2026-12-28.
+- The check for private values (checkblur) passes on the opening, frames 0 to 259.
+- The other points about the pictures under "About r4" are also true for r6, except for the cover.
+- The video is 52.3 seconds long, 1920x1080, in 16:9 only. It has one 1280x720 thumbnail and one 1920x1080 cover, both new. Captions are burned in, and there is no caption file. `r6/narration.md` has the text and the start times.
 
 ## About r5
 
