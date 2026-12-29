@@ -28,6 +28,7 @@ Use `r3`. It is the lead video. It says that Always On is available, so publish 
 
 - The pictures, the captions, the cover and the thumbnail are the same as in `r4`. Only the voice of line 1 changed, because r4 says "Mifune" wrong. Lines 2 to 7 are those of r4.
 - Nobody has listened to r5 from start to end. The operator heard only a sample of the name, and chose the spoken spelling Muh-foon. Listen to line 1 first, from 0:00 to 0:09. The voice is synthetic.
+- The longest rough stretch in line 1 of r5 is 160 ms, equal to the longest in r4 lines 2 to 7. Our old limit is 150 ms.
 - Publish r5 only after Console 1.32.0 and Always On are live in production.
 - check-render.py does not pass: r5 has the same 29 frame changes over its limit of 8.0 as r4, highest 43.18. `r4/frame-changes.md` lists each one with its cause. The operator accepted this exception for r4 on 2026-12-28.
 - The other points about the pictures under "About r4" are also true for r5: edited labels and icons, checklock, cut waits, moved columns, the dashboard, the removed Always On notice, the `agro hands` commands, and what is blurred or visible.

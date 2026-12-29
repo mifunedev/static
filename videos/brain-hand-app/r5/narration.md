@@ -7,7 +7,8 @@ Status: for review. Nobody has listened to r5 from start to end. The operator he
 - Only the voice of line 1 is new. From 8.7 s to the end, the voice track is identical to r4. The words and the captions did not change.
 - The new take was spoken at rate +8% and plays 1.5% slower, to fit the pictures. This also lowers its pitch by 1.5%.
 - In line 1 the voice is up to 0.1 s earlier or later than in r4 where a caption changes. Between those points the largest difference is 0.146 s.
-- The longest rough stretch in line 1 is 160 ms. In r4 it is 110 ms in line 1 and 160 ms in lines 2 to 7.
+- The longest rough stretch in line 1 is 160 ms. In r4 it is 110 ms in line 1 and 160 ms in lines 2 to 7. Our old limit is 150 ms.
+- Check result: the local transcription hears "Mifune" as "Mafoon", "Claude" as "cloud" and "Codex" as "codecs". The last two are the same in r4.
 
 ## Voice
 
