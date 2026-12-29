@@ -1,0 +1,91 @@
+1
+00:00:00,367 --> 00:00:02,667
+Mifune: on-demand cloud computers
+
+2
+00:00:02,667 --> 00:00:04,267
+for AI agents.
+
+3
+00:00:04,267 --> 00:00:05,667
+Watch one message become
+
+4
+00:00:05,667 --> 00:00:08,033
+two live changes on a real website.
+
+5
+00:00:08,300 --> 00:00:10,767
+This is the Brain, your primary computer.
+
+6
+00:00:10,767 --> 00:00:13,533
+We give a lead agent two website tasks:
+
+7
+00:00:13,533 --> 00:00:15,200
+a new page, and a way back
+
+8
+00:00:15,200 --> 00:00:16,400
+to the automatic theme.
+
+9
+00:00:16,867 --> 00:00:19,300
+It opens one tab for each task.
+
+10
+00:00:19,300 --> 00:00:21,167
+Two agents work at the same time.
+
+11
+00:00:21,433 --> 00:00:23,967
+For task one, a helper agent writes the page,
+
+12
+00:00:23,967 --> 00:00:26,600
+while task two moves ahead in its own tab.
+
+13
+00:00:27,000 --> 00:00:28,900
+Builds and tests run on a Hand,
+
+14
+00:00:28,900 --> 00:00:30,433
+a separate task computer.
+
+15
+00:00:30,433 --> 00:00:33,200
+The build passes, and so does every test.
+
+16
+00:00:34,400 --> 00:00:36,200
+Each change then waits on GitHub.
+
+17
+00:00:36,200 --> 00:00:38,633
+Nothing goes live until you approve.
+
+18
+00:00:38,900 --> 00:00:40,200
+Both are merged.
+
+19
+00:00:40,200 --> 00:00:41,733
+Now they're part of the website.
+
+20
+00:00:41,967 --> 00:00:43,467
+And here's the result, live.
+
+21
+00:00:43,467 --> 00:00:44,733
+The new page is up.
+
+22
+00:00:44,733 --> 00:00:46,700
+Pick Dark, then Automatic,
+
+23
+00:00:46,700 --> 00:00:48,367
+and the theme switches back.
