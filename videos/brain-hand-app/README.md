@@ -28,7 +28,8 @@ Use `r3`. It is the lead video. It says that Always On is available, so publish 
 ## About r6
 
 - The cover is new, with its fade into the first scene. The words, the sound, the captions and their times are those of `r5`.
-- The operator chose the cover on 2026-12-29. The operator has not confirmed the full r6 film.
+- The operator chose the cover on 2026-12-29.
+- On 2026-12-29 the operator said that this video, `r6`, is posted to YouTube. It was posted on the Mifune YouTube channel on 2026-12-29, with the cover in `r6/`: https://www.youtube.com/watch?v=RP09lShmIVg
 - The new cover shows the app of this video in a browser window, with "Brain resumed" and "Hand paired". The window is a drawing with an example address.
 - The fade ends at 4.33 s. From there to 8.33 s the content of the picture is the same as in r5, but it was encoded again. From 8.33 s to the end the picture is identical to r5.
 - During the 0.37 s fade after the cover, the faint caption "on-demand cloud computers." crosses the label "Hand paired". The fade itself is as in r5.

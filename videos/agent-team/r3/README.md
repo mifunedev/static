@@ -2,6 +2,8 @@
 
 Status: the newest version, for review. It has the pictures, the captions and the words of `../r2`. Only the voice changed.
 
+On 2026-12-29 the operator said that this video, `r3`, is posted to YouTube. It was posted on the Mifune YouTube channel on 2026-12-29, with the original cover, `cover-1920x1080.png`: https://www.youtube.com/watch?v=smC12TBf_A4
+
 | File | What it is |
 |---|---|
 | `mifune-agent-team-demo-r3-16x9.mp4` | The video: 53.7 s, 1920x1080, 30 frames per second, 16:9 only |

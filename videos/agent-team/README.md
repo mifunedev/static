@@ -12,6 +12,7 @@ This is the second video. It comes after `videos/brain-hand-app/r3`.
 
 ## About r3
 
+- On 2026-12-29 the operator said that this video, `r3`, is posted to YouTube. It was posted on the Mifune YouTube channel on 2026-12-29, with the original cover, `r3/cover-1920x1080.png`: https://www.youtube.com/watch?v=smC12TBf_A4
 - The pictures, the captions, the words, the cover and the thumbnail are the same as in `r2`. Only the voice changed.
 - On 2026-12-29, after the review links were sent, the operator said: "Latest round is good for now." Our checks did not include listening. The operator chose the spoken spelling Muh-foon. The voice is synthetic.
 - By our measurement, lines 3 and 4 of r3 are still rougher than brain-hand r4. The other lines are inside its range. Lines 5 (170 ms) and 7 (160 ms) are over our old limit of 150 ms for one rough stretch. We chose the takes with these same measures, so the better numbers do not prove that the scratchiness is gone.
