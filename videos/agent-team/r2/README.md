@@ -17,7 +17,7 @@ The video shows one real run, made on 2026-12-28. One message gives a lead agent
 
 ## Open points
 
-- `check-render.py` does not pass: 4 frame changes are over its limit of 8.0. The operator has not decided on this yet.
+- `check-render.py` does not pass: 4 frame changes are over its limit of 8.0. Round accepted as good for now; the 4 frame changes were disclosed and not mentioned separately.
   - Frame 338 (0:11.27, 8.132) and frame 340 (0:11.33, 8.037): a drawn move in scene 2, where the two task lines grow.
   - Frame 1344 (0:44.80, 135.263): the live page turns dark.
   - Frame 1381 (0:46.03, 133.962): the live page turns light.

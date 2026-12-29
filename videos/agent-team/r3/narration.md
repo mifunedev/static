@@ -1,6 +1,6 @@
 # Narration for agent-team r3
 
-Status: for review. Nobody has listened to r3 yet. The operator chose the spoken spelling Muh-foon for the name. The captions keep "Mifune".
+Status: for review. On 2026-12-29, after the review links were sent, the operator said: "Latest round is good for now." Our checks did not include listening. The operator chose the spoken spelling Muh-foon for the name. The captions keep "Mifune".
 
 Voice: synthetic, en-US-AndrewMultilingualNeural, rate +14%. The tempo of five lines was then changed, to fit the pictures: line 1 x0.989, line 2 x1.01, line 5 x0.992, line 6 x1.03, line 8 x0.981.
 

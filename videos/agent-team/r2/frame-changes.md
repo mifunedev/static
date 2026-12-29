@@ -1,6 +1,6 @@
 # Frame changes in agent-team r2
 
-`check-render.py` does not pass: 4 frame changes are over its limit of 8.0, highest 135.263. The operator has not decided on this yet.
+`check-render.py` does not pass: 4 frame changes are over its limit of 8.0, highest 135.263. Round accepted as good for now; the 4 frame changes were disclosed and not mentioned separately.
 
 - The value is the mean difference between a frame and the frame before it.
 - Frame 0 is the first frame. The video has 1611 frames at 30 frames per second.

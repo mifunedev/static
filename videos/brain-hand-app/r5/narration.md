@@ -1,6 +1,6 @@
 # Narration for brain-hand-app r5
 
-Status: for review. Nobody has listened to r5 from start to end. The operator heard only a sample of the name, and chose the spoken spelling Muh-foon.
+Status: for review. On 2026-12-29, after the review links were sent, the operator said: "Latest round is good for now." Our checks did not include listening. The operator chose the spoken spelling Muh-foon.
 
 ## What changed from r4
 

@@ -14,11 +14,11 @@ Status: the newest version, for review. It has the pictures, the captions and th
 
 ## Open points
 
-- `check-render.py` does not pass: 4 frame changes are over its limit of 8.0, the same as in r2. The operator has not decided on this yet.
+- `check-render.py` does not pass: 4 frame changes are over its limit of 8.0, the same as in r2. Round accepted as good for now; the 4 frame changes were disclosed and not mentioned separately.
   - Frame 338 (0:11.27, 8.132) and frame 340 (0:11.33, 8.037): a drawn move in scene 2, where the two task lines grow.
   - Frame 1344 (0:44.80, 135.263): the live page turns dark.
   - Frame 1381 (0:46.03, 133.962): the live page turns light.
-- Nobody has listened to the narration yet. Listen to "Mifune" at the start first. The operator chose the spoken spelling Muh-foon. Then listen for scratchy places. The voice is synthetic.
+- On 2026-12-29, after the review links were sent, the operator said: "Latest round is good for now." Our checks did not include listening. The operator chose the spoken spelling Muh-foon. The voice is synthetic.
 
 ## The voice
 

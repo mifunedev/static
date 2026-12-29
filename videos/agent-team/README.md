@@ -13,10 +13,10 @@ This is the second video. It comes after `videos/brain-hand-app/r3`.
 ## About r3
 
 - The pictures, the captions, the words, the cover and the thumbnail are the same as in `r2`. Only the voice changed.
-- Nobody has listened to the narration of r3 yet. Listen to "Mifune" at the start first. The operator chose the spoken spelling Muh-foon. Then listen for scratchy places. The voice is synthetic.
+- On 2026-12-29, after the review links were sent, the operator said: "Latest round is good for now." Our checks did not include listening. The operator chose the spoken spelling Muh-foon. The voice is synthetic.
 - By our measurement, lines 3 and 4 of r3 are still rougher than brain-hand r4. The other lines are inside its range. Lines 5 (170 ms) and 7 (160 ms) are over our old limit of 150 ms for one rough stretch. We chose the takes with these same measures, so the better numbers do not prove that the scratchiness is gone.
 - Why agent-team r2 measures rougher than brain-hand r4: The roughness is already in the raw takes from the speech service; our processing did not add it. In r2 the loudness of the voice flutters more, 30 to 75 times per second, in its low range (200 to 1000 Hz): median 8.7 % against 6.6 % in r4. The voice pulses are also a little less regular. This fits the word "scratchy", but it does not prove that this is what the operator hears: there are 8 lines against 6, with different texts, and 56 measures were compared.
-- check-render.py does not pass: r3 has the same 4 frame changes over its limit of 8.0 as r2. The operator has not decided on this yet.
+- check-render.py does not pass: r3 has the same 4 frame changes over its limit of 8.0 as r2. Round accepted as good for now; the 4 frame changes were disclosed and not mentioned separately.
   - Frame 338 (0:11.27, 8.132) and frame 340 (0:11.33, 8.037): a drawn move in scene 2, where the two task lines grow.
   - Frame 1344 (0:44.80, 135.263): the live page turns dark.
   - Frame 1381 (0:46.03, 133.962): the live page turns light.
@@ -24,7 +24,7 @@ This is the second video. It comes after `videos/brain-hand-app/r3`.
 
 ## About r2
 
-- check-render.py does not pass: 4 frame changes over its limit of 8.0. The operator has not decided on this yet.
+- check-render.py does not pass: 4 frame changes over its limit of 8.0. Round accepted as good for now; the 4 frame changes were disclosed and not mentioned separately.
   - Frame 338 (0:11.27, 8.132) and frame 340 (0:11.33, 8.037): a drawn move in scene 2, where the two task lines grow.
   - Frame 1344 (0:44.80, 135.263): the live page turns dark.
   - Frame 1381 (0:46.03, 133.962): the live page turns light.
