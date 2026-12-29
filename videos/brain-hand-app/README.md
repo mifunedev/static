@@ -2,11 +2,12 @@
 
 Each revision has its own folder. Add a new folder for a new revision. Do not overwrite an earlier one.
 
-Use `r3`. It is the lead video. It says that Always On is available, so publish it when Always On is live. `r2` is an older version with the same Always On line. It stays here as history. `r4` is a newer version, for review. It does not replace `r3`.
+Use `r3`. It is the lead video. It says that Always On is available, so publish it when Always On is live. `r2` is an older version with the same Always On line. It stays here as history. `r5` is the newest version, for review. It does not replace `r3`. `r4` is the version before it, with the same pictures.
 
 | Revision | Length | What changed |
 |---|---|---|
-| `r4` (for review) | 52 s | Current Console labels and icons, "computer" wording, new narration, cover, thumbnail and end card |
+| `r5` (newest, for review) | 52 s | The pictures of `r4`. Line 1 has a new voice take, because r4 says "Mifune" wrong |
+| `r4` (earlier version) | 52 s | Current Console labels and icons, "computer" wording, new narration, cover, thumbnail and end card |
 | `r3` (lead video) | 49 s | Three raspy narration lines replaced |
 | `r2` | 49 s | "Brain node" and "hand node" wording, live usage dashboard, Herdr and Always On lines, new cover and thumbnail |
 | `r1` | 45 s | First version, with a title banner and a sample app |
@@ -22,6 +23,15 @@ Use `r3`. It is the lead video. It says that Always On is available, so publish 
 - The usage dashboard was filmed after the rest. Its title was edited to "Hand node usage". Its readings are real.
 - When the video was recorded, the Console said that switching existing nodes to Always On was disabled. That notice was removed from the pairing shot. The greyed-out "Switch to Always On" button is briefly visible.
 - The account name, node IDs and private IPs are blurred. Node names and the private app's address are visible.
+
+## About r5
+
+- The pictures, the captions, the cover and the thumbnail are the same as in `r4`. Only the voice of line 1 changed, because r4 says "Mifune" wrong. Lines 2 to 7 are those of r4.
+- Nobody has listened to r5 from start to end. The operator heard only a sample of the name, and chose the spoken spelling Muh-foon. Listen to line 1 first, from 0:00 to 0:09. The voice is synthetic.
+- Publish r5 only after Console 1.32.0 and Always On are live in production.
+- check-render.py does not pass: r5 has the same 29 frame changes over its limit of 8.0 as r4, highest 43.18. `r4/frame-changes.md` lists each one with its cause. The operator accepted this exception for r4 on 2026-12-28.
+- The other points about the pictures under "About r4" are also true for r5: edited labels and icons, checklock, cut waits, moved columns, the dashboard, the removed Always On notice, the `agro hands` commands, and what is blurred or visible.
+- The video is 52.3 seconds long, 1920x1080, in 16:9 only. Captions are burned in, and there is no caption file. `r5/narration.md` has the text and what changed in the sound.
 
 ## About r4
 
