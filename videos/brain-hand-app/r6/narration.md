@@ -1,6 +1,6 @@
 # Narration for brain-hand-app r6
 
-Status: for review. The operator chose the cover. The operator has not watched this round yet. The sound is that of `r5`. Our checks did not include listening. The operator chose the spoken spelling Muh-foon.
+Status: for review. The operator chose the cover on 2026-12-29. The operator has not confirmed the full r6 film. The sound is that of `r5`. Our checks did not include listening. The operator chose the spoken spelling Muh-foon.
 
 ## What changed from r5
 
