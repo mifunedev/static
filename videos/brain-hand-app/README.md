@@ -6,7 +6,7 @@ Use `r3`. It is the lead video. It says that Always On is available, so publish 
 
 | Revision | Length | What changed |
 |---|---|---|
-| `r6` (newest, for review) | 52 s | A new cover and its fade. All else is that of `r5` |
+| `r6` (newest, for review) | 52 s | A new cover and its fade. The 1920x1080 cover is the only thumbnail to use. All else is that of `r5` |
 | `r5` (earlier version) | 52 s | The pictures of `r4`. Line 1 has a new voice take, because r4 says "Mifune" wrong |
 | `r4` (earlier version) | 52 s | Current Console labels and icons, "computer" wording, new narration, cover, thumbnail and end card |
 | `r3` (lead video) | 49 s | Three raspy narration lines replaced |
@@ -32,12 +32,13 @@ Use `r3`. It is the lead video. It says that Always On is available, so publish 
 - The new cover shows the app of this video in a browser window, with "Brain resumed" and "Hand paired". The window is a drawing with an example address.
 - The fade ends at 4.33 s. From there to 8.33 s the content of the picture is the same as in r5, but it was encoded again. From 8.33 s to the end the picture is identical to r5.
 - During the 0.37 s fade after the cover, the faint caption "on-demand cloud computers." crosses the label "Hand paired". The fade itself is as in r5.
+- There is one thumbnail: the 1920x1080 cover. A 1280x720 version is also in the repository, but no page offers it.
 - The sound is that of r5, so the points about the voice of r5 are also true for r6. Our checks did not include listening. The voice is synthetic.
 - Publish r6 only after Console 1.32.0 and Always On are live in production.
 - check-render.py does not pass: r6 has the same 29 frame changes over its limit of 8.0 as r5 and r4, highest 43.18 at frame 435. All of them are after 8.33 s, in the unchanged part. The new cover adds none. The operator accepted this exception for r4 on 2026-12-28.
 - The check for private values (checkblur) passes on the opening, frames 0 to 259.
 - The other points about the pictures under "About r4" are also true for r6, except for the cover.
-- The video is 52.3 seconds long, 1920x1080, in 16:9 only. It has one 1280x720 thumbnail and one 1920x1080 cover, both new. Captions are burned in, and there is no caption file. `r6/narration.md` has the text and the start times.
+- The video is 52.3 seconds long, 1920x1080, in 16:9 only. Captions are burned in, and there is no caption file. `r6/narration.md` has the text and the start times.
 
 ## About r5
 
